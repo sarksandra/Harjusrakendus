@@ -9,8 +9,8 @@
 <body>
     <form id="form1" runat="server">
          <div>
-             <h1>Autod</h1>
-             <div>
+             <h1>Royal Family</h1>
+             <%--<div>
                  <asp:Xml ID="xml" runat="server" DocumentSource="~/autod.xml" TransformSource="~/autod.xslt" />
             </div>
             <div>
@@ -30,7 +30,11 @@
             </div>
             <div>
                 <asp:Xml ID="xml6" runat="server" DocumentSource="~/autod.xml" TransformSource="~/universaalne_struktuuri_vaade.xslt" />
+            </div>--%>
+             <div>
+                <asp:Xml ID="xml5" runat="server" DocumentSource="~/ElisabethII.xml" TransformSource="~/Elisabeth1.xslt" />
             </div>
+
          </div>
     </form>
 </body>

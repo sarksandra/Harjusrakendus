@@ -79,6 +79,9 @@
     <Content Include="autod6.xslt">
       <SubType>Designer</SubType>
     </Content>
+    <Content Include="Elisabeth1.xslt" />
+    <Content Include="ElisabethII.aspx" />
+    <Content Include="ElisabethII.xml" />
     <Content Include="Global.asax" />
     <Content Include="inimesed.xml" />
     <Content Include="inimesed.xsl" />
@@ -115,7 +118,6 @@
     </Compile>
     <Compile Include="parameetritega.aspx.cs">
       <DependentUpon>parameetritega.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
     </Compile>
     <Compile Include="parameetritega.aspx.designer.cs">
       <DependentUpon>parameetritega.aspx</DependentUpon>

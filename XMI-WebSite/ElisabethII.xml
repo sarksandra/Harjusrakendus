@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<inimened>
+	<eesnimi>Elizabeth II</eesnimi>
+	<sugu>Naine</sugu>
+	<synd>1962</synd>
+	<surm>2022</surm>
+	<lapsed>
+		<inimene>
+			<eesnimi>Charles III</eesnimi>
+			<sugu>Mees</sugu>
+			<synd>1948</synd>
+			<surm></surm>
+			<lapsed>
+				<inimene>
+					<eesnimi>William</eesnimi>
+					<sugu>Mees</sugu>
+					<synd>1982</synd>
+					<surm></surm>
+					<lapsed>
+						<inimene>
+							<eesnimi>George</eesnimi>
+							<sugu>Mees</sugu>
+							<synd>2013</synd>
+							<surm></surm>
+						</inimene>
+						<inimene>
+							<eesnimi>Charlotte</eesnimi>
+							<sugu>Naine</sugu>
+							<synd>2015</synd>
+							<surm></surm>
+						</inimene>
+						<inimene>
+							<eesnimi>Louis</eesnimi>
+							<sugu>Mees</sugu>
+							<synd>2018</synd>
+							<surm></surm>
+						</inimene>
+					</lapsed>
+				</inimene>
+				<inimene>
+					<eesnimi>Harry</eesnimi>
+					<sugu>Mees</sugu>
+					<synd>1984</synd>
+					<surm></surm>
+					<lapsed>
+						<inimene>
+							<eesnimi>Archie</eesnimi>
+							<sugu>Mees</sugu>
+							<synd>2019</synd>
+							<surm></surm>
+						</inimene>
+						<inimene>
+							<eesnimi>Lilibet</eesnimi>
+							<sugu>Naine</sugu>
+							<synd>2021</synd>
+							<surm></surm>
+						</inimene>
+					</lapsed>
+				</inimene>
+			</lapsed>
+		</inimene>
+		<inimene>
+			<eesnimi>Anne</eesnimi>
+			<sugu>Naine</sugu>
+			<synd>1950</synd>
+			<surm></surm>
+			<lapsed>
+				<inimene>
+					<eesnimi>Peter Philips</eesnimi>
+					<sugu>Mees</sugu>
+					<synd>1977</synd>
+					<surm></surm>
+				</inimene>
+				<inimene>
+					<eesnimi>Zara</eesnimi>
+					<sugu>Naine</sugu>
+					<synd>1981</synd>
+					<surm></surm>
+				</inimene>
+			</lapsed>
+		</inimene>
+		<inimene>
+			<eesnimi>Andrew</eesnimi>
+			<sugu>Mees</sugu>
+			<synd>1960</synd>
+			<surm></surm>
+			<lapsed>
+				<inimene>
+					<eesnimi>Beatrice</eesnimi>
+					<sugu>Naine</sugu>
+					<synd>1988</synd>
+					<surm></surm>
+				</inimene>
+				<inimene>
+					<eesnimi>Eugenie</eesnimi>
+					<sugu>Naine</sugu>
+					<synd>1990</synd>
+					<surm></surm>
+				</inimene>
+			</lapsed>
+		</inimene>
+		<inimene>
+			<eesnimi>Edward</eesnimi>
+			<sugu>Mees</sugu>
+			<synd>1964</synd>
+			<surm></surm>
+			<lapsed>
+				<inimene>
+					<eesnimi>Louise Mountbatten-Windsor</eesnimi>
+					<sugu>Naine</sugu>
+					<synd>2003</synd>
+					<surm></surm>
+				</inimene>
+				<inimene>
+					<eesnimi>James Mountbatten-Windsor</eesnimi>
+					<sugu>Mees</sugu>
+					<synd>2007</synd>
+					<surm></surm>
+				</inimene>
+			</lapsed>
+		</inimene>		
+	</lapsed>
+</inimened>
+
+
+

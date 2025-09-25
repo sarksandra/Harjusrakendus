@@ -3,6 +3,7 @@
 	<xsl:output encoding="UTF-8" method="html" />
 	<xsl:param name="otsing">ar</xsl:param>
 	<xsl:param name="pikkus">5</xsl:param>
+	<xsl:param name="vanuseAasta">2</xsl:param>
 	<xsl:template match="/">
 		Nimed, mis sisaldavad kombinatsiooni <xsl:value-of select="$otsing" />:
 		<xsl:for-each select="/inimesed/inimene[contains(eesnimi, $otsing)]">

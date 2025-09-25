@@ -3,59 +3,23 @@
   "WorkspaceRootPath": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\parameetritega1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\elisabeth1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:elisabeth1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\parameetritega.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\parameetritega.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\parameetritega.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\inimesed2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\inimesed1.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed1.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed1.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\inimesed.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\elisabethii.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:elisabethii.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\autod3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\elisabethii.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:elisabethii.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\inimesed.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\inimesed4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\inimesed3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\autod.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
@@ -63,23 +27,75 @@
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\autod5.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod5.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\autod2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod2.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod6.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod6.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\autod4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\parameetritega.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:parameetritega.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:inimesed.xsl||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod3.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod5.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod5.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod2.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod4.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
@@ -87,20 +103,12 @@
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|c:\\users\\opilane\\source\\repos\\harjusrakendus\\xmi-website\\autod1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:autod1.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\universaalne_tabelite_vaade.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:universaalne_tabelite_vaade.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{790479D8-1D0A-4993-9ECF-263F41289683}|XMl-WebSite1.csproj|C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\universaalne_struktuuri_vaade.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -114,34 +122,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 9,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Parameetritega.aspx.designer.cs",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Parameetritega.aspx.designer.cs",
-              "RelativeDocumentMoniker": "Parameetritega.aspx.designer.cs",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Parameetritega.aspx.designer.cs",
-              "RelativeToolTip": "Parameetritega.aspx.designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T10:04:26.617Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Parameetritega.aspx.cs",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Parameetritega.aspx.cs",
-              "RelativeDocumentMoniker": "Parameetritega.aspx.cs",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Parameetritega.aspx.cs*",
-              "RelativeToolTip": "Parameetritega.aspx.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T10:00:21.72Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
@@ -152,72 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "parameetritega1.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega1.xslt",
-              "RelativeDocumentMoniker": "parameetritega1.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega1.xslt",
-              "RelativeToolTip": "parameetritega1.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T10:03:08.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Parameetritega.aspx",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Parameetritega.aspx",
-              "RelativeDocumentMoniker": "Parameetritega.aspx",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Parameetritega.aspx*",
-              "RelativeToolTip": "Parameetritega.aspx*",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-09-25T09:59:18.314Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "inimesed4.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed4.xslt",
-              "RelativeDocumentMoniker": "inimesed4.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed4.xslt",
-              "RelativeToolTip": "inimesed4.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:29:46.986Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "inimesed.xml",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xml",
-              "RelativeDocumentMoniker": "inimesed.xml",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xml",
-              "RelativeToolTip": "inimesed.xml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2025-09-25T08:50:50.811Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "inimesed.xsl",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xsl",
-              "RelativeDocumentMoniker": "inimesed.xsl",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xsl",
-              "RelativeToolTip": "inimesed.xsl",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:11:58.763Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "inimesed1.xsl",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed1.xsl",
               "RelativeDocumentMoniker": "inimesed1.xsl",
@@ -230,89 +147,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "inimesed.aspx",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.aspx",
-              "RelativeDocumentMoniker": "inimesed.aspx",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.aspx",
-              "RelativeToolTip": "inimesed.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-09-25T07:54:28.285Z",
+              "DocumentIndex": 6,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-25T07:53:09.346Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "inimesed2.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed2.xslt",
-              "RelativeDocumentMoniker": "inimesed2.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed2.xslt",
-              "RelativeToolTip": "inimesed2.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:11:56.019Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "inimesed3.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed3.xslt",
-              "RelativeDocumentMoniker": "inimesed3.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed3.xslt",
-              "RelativeToolTip": "inimesed3.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:11:54.284Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "autod3.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod3.xslt",
-              "RelativeDocumentMoniker": "autod3.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod3.xslt",
-              "RelativeToolTip": "autod3.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:16:28.203Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "autod.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.xslt",
-              "RelativeDocumentMoniker": "autod.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.xslt",
-              "RelativeToolTip": "autod.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:16:24.05Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "packages.config",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\packages.config",
-              "RelativeDocumentMoniker": "packages.config",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\packages.config",
-              "RelativeToolTip": "packages.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-09-25T09:11:53.004Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
               "Title": "autod.xml",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.xml",
               "RelativeDocumentMoniker": "autod.xml",
@@ -325,46 +173,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "autod2.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.xslt",
-              "RelativeDocumentMoniker": "autod2.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.xslt",
-              "RelativeToolTip": "autod2.xslt",
+              "DocumentIndex": 4,
+              "Title": "autod.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.xslt",
+              "RelativeDocumentMoniker": "autod.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.xslt",
+              "RelativeToolTip": "autod.xslt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:16:26.955Z",
+              "WhenOpened": "2025-09-25T09:16:24.05Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "autod5.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod5.xslt",
-              "RelativeDocumentMoniker": "autod5.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod5.xslt",
-              "RelativeToolTip": "autod5.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:16:30.138Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "autod2.aspx",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.aspx",
-              "RelativeDocumentMoniker": "autod2.aspx",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.aspx",
-              "RelativeToolTip": "autod2.aspx",
+              "DocumentIndex": 2,
+              "Title": "ElisabethII.aspx",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\ElisabethII.aspx",
+              "RelativeDocumentMoniker": "ElisabethII.aspx",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\ElisabethII.aspx",
+              "RelativeToolTip": "ElisabethII.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-09-18T11:43:40.648Z",
+              "WhenOpened": "2025-09-25T12:04:04.341Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 3,
+              "Title": "ElisabethII.xml",
+              "DocumentMoniker": "C:\\Users\\opilane\\Source\\Repos\\Harjusrakendus\\XMI-WebSite\\ElisabethII.xml",
+              "RelativeDocumentMoniker": "ElisabethII.xml",
+              "ToolTip": "C:\\Users\\opilane\\Source\\Repos\\Harjusrakendus\\XMI-WebSite\\ElisabethII.xml",
+              "RelativeToolTip": "ElisabethII.xml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-09-25T11:43:53.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "autod6.xslt",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod6.xslt",
               "RelativeDocumentMoniker": "autod6.xslt",
@@ -377,33 +225,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "autod4.xslt",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod4.xslt",
-              "RelativeDocumentMoniker": "autod4.xslt",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod4.xslt",
-              "RelativeToolTip": "autod4.xslt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Elisabeth1.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Elisabeth1.xslt",
+              "RelativeDocumentMoniker": "Elisabeth1.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Elisabeth1.xslt",
+              "RelativeToolTip": "Elisabeth1.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:16:29.131Z",
+              "WhenOpened": "2025-09-25T12:07:30.584Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "autod.aspx",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.aspx",
-              "RelativeDocumentMoniker": "autod.aspx",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.aspx",
-              "RelativeToolTip": "autod.aspx",
+              "DocumentIndex": 8,
+              "Title": "inimesed.xml",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xml",
+              "RelativeDocumentMoniker": "inimesed.xml",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xml",
+              "RelativeToolTip": "inimesed.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-09-25T08:50:50.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "inimesed.aspx",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.aspx",
+              "RelativeDocumentMoniker": "inimesed.aspx",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.aspx",
+              "RelativeToolTip": "inimesed.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-09-25T07:51:29.585Z",
+              "WhenOpened": "2025-09-25T07:54:28.285Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 7,
               "Title": "Global.asax.cs",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Global.asax.cs",
               "RelativeDocumentMoniker": "Global.asax.cs",
@@ -416,7 +277,181 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "parameetritega.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx.cs",
+              "RelativeDocumentMoniker": "parameetritega.aspx.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx.cs",
+              "RelativeToolTip": "parameetritega.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:00:21.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "parameetritega.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx.designer.cs",
+              "RelativeDocumentMoniker": "parameetritega.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx.designer.cs",
+              "RelativeToolTip": "parameetritega.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:04:26.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "inimesed4.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed4.xslt",
+              "RelativeDocumentMoniker": "inimesed4.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed4.xslt",
+              "RelativeToolTip": "inimesed4.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:29:46.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "inimesed3.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed3.xslt",
+              "RelativeDocumentMoniker": "inimesed3.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed3.xslt",
+              "RelativeToolTip": "inimesed3.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:11:54.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "inimesed2.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed2.xslt",
+              "RelativeDocumentMoniker": "inimesed2.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed2.xslt",
+              "RelativeToolTip": "inimesed2.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:11:56.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "parameetritega1.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega1.xslt",
+              "RelativeDocumentMoniker": "parameetritega1.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega1.xslt",
+              "RelativeToolTip": "parameetritega1.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T10:03:08.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\packages.config",
+              "RelativeDocumentMoniker": "packages.config",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\packages.config",
+              "RelativeToolTip": "packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-25T09:11:53.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "parameetritega.aspx",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx",
+              "RelativeDocumentMoniker": "parameetritega.aspx",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\parameetritega.aspx",
+              "RelativeToolTip": "parameetritega.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-25T09:59:18.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "inimesed.xsl",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xsl",
+              "RelativeDocumentMoniker": "inimesed.xsl",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\inimesed.xsl",
+              "RelativeToolTip": "inimesed.xsl",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:11:58.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "autod3.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod3.xslt",
+              "RelativeDocumentMoniker": "autod3.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod3.xslt",
+              "RelativeToolTip": "autod3.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:16:28.203Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 22,
+              "Title": "autod2.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.xslt",
+              "RelativeDocumentMoniker": "autod2.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod2.xslt",
+              "RelativeToolTip": "autod2.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:16:26.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "autod5.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod5.xslt",
+              "RelativeDocumentMoniker": "autod5.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod5.xslt",
+              "RelativeToolTip": "autod5.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:16:30.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "autod4.xslt",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod4.xslt",
+              "RelativeDocumentMoniker": "autod4.xslt",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod4.xslt",
+              "RelativeToolTip": "autod4.xslt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-09-25T09:16:29.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "autod.aspx",
+              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.aspx",
+              "RelativeDocumentMoniker": "autod.aspx",
+              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod.aspx",
+              "RelativeToolTip": "autod.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-25T07:51:29.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
               "Title": "autod1.xslt",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\autod1.xslt",
               "RelativeDocumentMoniker": "autod1.xslt",
@@ -424,12 +459,11 @@
               "RelativeToolTip": "autod1.xslt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T09:12:39.055Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-25T09:12:39.055Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 26,
               "Title": "universaalne_tabelite_vaade.xslt",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\universaalne_tabelite_vaade.xslt",
               "RelativeDocumentMoniker": "universaalne_tabelite_vaade.xslt",
@@ -437,12 +471,11 @@
               "RelativeToolTip": "universaalne_tabelite_vaade.xslt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
-              "WhenOpened": "2025-09-25T08:00:40.853Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-25T08:00:40.853Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "universaalne_struktuuri_vaade.xslt",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\universaalne_struktuuri_vaade.xslt",
               "RelativeDocumentMoniker": "universaalne_struktuuri_vaade.xslt",
@@ -451,19 +484,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
               "WhenOpened": "2025-09-25T07:48:41.142Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "Web.config",
-              "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Web.config",
-              "RelativeDocumentMoniker": "Web.config",
-              "ToolTip": "C:\\Users\\opilane\\source\\repos\\Harjusrakendus\\XMI-WebSite\\Web.config",
-              "RelativeToolTip": "Web.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2025-09-25T07:53:09.346Z",
-              "EditorCaption": ""
             }
           ]
         }
